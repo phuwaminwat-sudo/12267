@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameReview</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">GameReview</div>
+    <ul>
+        <li>หน้าแรก</li>
+        <li>เกมมาแรง</li>
+        <li>เกมใหม่</li>
+        <li>รีวิวทั้งหมด</li>
+    </ul>
+    <div class="search">
+        <input type="text" placeholder="ค้นหาเกม...">
+        
+    </div>
+    <button id="darkToggle">🌙</button>
+</nav>
+
+<div class="hero">
+    <div class="hero-content">
+        <p>อันดับ 1 เกมยอดนิยม</p>
+        <h1>Cyber Shadow</h1>
+        <p>เกม Action RPG โลกไซเบอร์สุดเข้มข้น</p>
+        <button class="btn btn-primary">อ่านรีวิว</button>
+        <button class="btn btn-secondary">ดูตัวอย่าง</button>
+    </div>
+</div>
+
+<section>
+    <h2>🔥เกมมาแรงวันนี้🔥</h2>
+    <div class="card-row">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420">
+            <div class="card-content">
+                <h4>Cyber Strike</h4>
+                <p>FPS • 8.8/10</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>📸 แกลเลอรีเกม</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GameReview</p>
+</footer>
+<button id="topBtn">↑</button>
+
+<script>
+const topBtn = document.getElementById("topBtn");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+};
+
+topBtn.onclick = function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+
+const toggle = document.getElementById("darkToggle");
+
+toggle.onclick = function(){
+    document.body.classList.toggle("light-mode");
+};
+</script>
+</body>
+</html>
